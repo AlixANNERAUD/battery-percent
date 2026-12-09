@@ -2,7 +2,7 @@
 name = "battery-percent"
 version = "2.1.1"
 edition = "2024"
-rust-version = "1.88"
+rust-version = "1.85"
 description = "Turn a battery voltage into a realistic charge percentage: LiPo, Li-ion 18650, LiFePO4, NiMH and alkaline discharge curves for embedded no_std, backed by a tiny C99 core"
 authors = ["Alix ANNERAUD <alix@anneraud.fr>"]
 license = "MIT"

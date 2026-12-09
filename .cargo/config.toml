@@ -1,0 +1,4 @@
+# Keep the latest dependency releases in Cargo.lock. Resolver 3 otherwise
+# prefers releases that support the lower rust-version.
+[resolver]
+incompatible-rust-versions = "allow"

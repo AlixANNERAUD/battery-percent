@@ -236,3 +236,8 @@ Releases are automated, see [RELEASING.md](https://github.com/AlixANNERAUD/batte
 ## License
 
 [MIT](https://github.com/AlixANNERAUD/battery-percent/blob/main/LICENSE)
+
+---
+
+Developed by [Alix ANNERAUD](https://alix.anneraud.fr).
+The [project page](https://alix.anneraud.fr/projects/battery-percent) explains the design choices.

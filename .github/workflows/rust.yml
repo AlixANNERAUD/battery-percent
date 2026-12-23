@@ -48,6 +48,7 @@ jobs:
     runs-on: ubuntu-latest
     env:
       MISE_ENV: msrv
+      CARGO_RESOLVER_INCOMPATIBLE_RUST_VERSIONS: allow
     steps:
       - uses: actions/checkout@v7
 
